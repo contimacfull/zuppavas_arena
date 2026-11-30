@@ -1,10 +1,17 @@
-# Zuppavas Arena – Legal documents
+# Zuppavas Arena – legal documents
 
-Terms and Conditions and Privacy Policy for the mobile app **Zuppavas Arena** (publisher: Alexandru Dan, contact: oadSupport (at) gmail.com).
+Legal documents for the mobile app **Zuppavas Arena**. Developer: Alexandru Dan.
 
-| | English | Español | Deutsch | Română |
-|---|---|---|---|---|
-| Terms and Conditions | [en](terms-and-conditions/en.md) | [es](terms-and-conditions/es.md) | [de](terms-and-conditions/de.md) | [ro](terms-and-conditions/ro.md) |
-| Privacy Policy | [en](privacy-policy/en.md) | [es](privacy-policy/es.md) | [de](privacy-policy/de.md) | [ro](privacy-policy/ro.md) |
+The current documents are published as web pages (English only; the app itself is available in English, Spanish, German and Italian):
+
+- Terms and Conditions: https://contimacfull.github.io/zuppavas_arena/terms-en.html
+- Privacy Policy: https://contimacfull.github.io/zuppavas_arena/privacy-en.html
+- Licenses: https://contimacfull.github.io/zuppavas_arena/licenses-en.html
+- Support: https://contimacfull.github.io/zuppavas_arena/support-en.html
+
+The files in the folders `privacy-policy/` and `terms-and-conditions/` are **superseded notices** that replaced documents written for an earlier, paid and ad-free version of the app. Older versions remain in the Git history only.
 
 This repository contains only these documents; it does not contain the app's source code.
+
+Developer: Alexandru Dan
+Email: oadsupport (at) gmail.com
